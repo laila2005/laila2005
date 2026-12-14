@@ -29,8 +29,10 @@
 
 | | Project | What it does | Try it |
 | :-: | --- | --- | --- |
-| 💬 | **Zagel** | Enterprise real-time messaging: client-side end-to-end encryption and 1080p peer-to-peer video calls. Next.js, FastAPI, WebSockets and WebRTC, with a native Android build from the same codebase | [Live](https://zagel-orpin.vercel.app/) · [Source](https://github.com/laila2005/messaging-system) · [Case study](https://my-portfolio-mm2c.vercel.app/projects/zagel) |
-| 🚑 | **Inqaz-app** | Highway emergency response: computer vision detects accidents from a live camera feed, triages them and dispatches help with exact GPS | [Case study](https://my-portfolio-mm2c.vercel.app/projects/inqaz) |
+| 💬 | **Zagel** | Real-time messaging with WebSockets and WebRTC video calls. Next.js, FastAPI, Capacitor Android build. The README lists what it cannot do yet | [Live](https://zagel-orpin.vercel.app/) · [Source](https://github.com/laila2005/messaging-system) · [Case study](https://my-portfolio-mm2c.vercel.app/projects/zagel) |
+| 🚑 | **Inqaz-app** | Highway emergency response: computer vision detects accidents from a live camera feed, triages them and dispatches help with exact GPS | [Source](https://github.com/laila2005/Inqaz) · [Case study](https://my-portfolio-mm2c.vercel.app/projects/inqaz) |
+| 🐾 | **PetPluse** | Pet-care marketplace for Egypt: vets, trainers, adoption, hosting and a VetAI assistant. React, Node/Express, Supabase. Payments are mocked | [Live](https://www.petpluse.com/) · [Source](https://github.com/laila2005/PetPulse) |
+| 💼 | **job-hunting** | Autonomous job-search platform: daily scraper, Gemini fit-scoring, apply packs, WhatsApp digest | [Demo](https://job-hunting-eosin.vercel.app/?demo=1) · [Source](https://github.com/laila2005/job-hunting) |
 | 🎙️ | **RiseList** | Voice-first productivity: Gemini AI turns a rambling voice note into a prioritised, scheduled day. Flutter, Firebase | [Live](https://rise-list.vercel.app) · [Case study](https://my-portfolio-mm2c.vercel.app/projects/riselist) |
 | 🛰️ | **FlameLens** | NASA Space Apps 2026 fire-evidence dashboard, built with team AstroSpark | [Live](https://flamelens-steel.vercel.app/) · [Case study](https://my-portfolio-mm2c.vercel.app/projects/flamelens) |
 | 🤖 | **TalentScout AI × Lili** | CV-screening AI agent, 3rd place at Agents at Work | [Live](https://lili-hr-agent.vercel.app) · [Case study](https://my-portfolio-mm2c.vercel.app/projects/talentscout-ai-lili) |
@@ -62,7 +64,7 @@
 <summary><b>🧭 Choose your path: what are you here for?</b></summary>
 <br>
 
-- **Hiring?** Start with [Zagel](https://zagel-orpin.vercel.app/): live, public source, and a real-time system from the architecture down to the encryption. Then [Inqaz](https://my-portfolio-mm2c.vercel.app/projects/inqaz) for AI and computer vision.
+- **Hiring?** Start with [Zagel](https://zagel-orpin.vercel.app/): live, public source, and a real-time system with an honest list of what it cannot do yet. Then [Inqaz](https://my-portfolio-mm2c.vercel.app/projects/inqaz) for AI and computer vision.
 - **Want the full picture?** The [portfolio](https://my-portfolio-mm2c.vercel.app/) has every project, with the exact skills each one used.
 - **Want to collaborate?** [Email me](mailto:laila.mohamed.fikry@gmail.com). I answer fast.
 
