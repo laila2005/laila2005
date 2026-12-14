@@ -52,6 +52,12 @@
 
 ---
 
+## 🔐 Security habits
+
+I audit my own repositories for leaked secrets and broken access control, rewrite git history when a secret slipped in, and fix what I find. Each fix is documented in the repo's commits.
+
+---
+
 ## 🛠️ Toolbox
 
 <p align="center">
@@ -66,7 +72,7 @@
 
 - **Hiring?** Start with [Zagel](https://zagel-orpin.vercel.app/): live, public source, and a real-time system with an honest list of what it cannot do yet. Then [Inqaz](https://my-portfolio-mm2c.vercel.app/projects/inqaz) for AI and computer vision.
 - **Want the full picture?** The [portfolio](https://my-portfolio-mm2c.vercel.app/) has every project, with the exact skills each one used.
-- **Want to collaborate?** [Email me](mailto:laila.mohamed.fikry@gmail.com). I answer fast.
+- **Want to collaborate?** [Use the contact form](https://my-portfolio-mm2c.vercel.app/#contact). I answer fast.
 
 </details>
 
@@ -84,7 +90,7 @@ I paint, I travel, and I like adventure. The butterflies on my portfolio come fr
 </p>
 
 <p align="center">
-  🦋 <b>Let's build something that matters.</b> <a href="mailto:laila.mohamed.fikry@gmail.com">Say hello</a>
+  🦋 <b>Let's build something that matters.</b> <a href="https://my-portfolio-mm2c.vercel.app/#contact">Say hello</a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:A78BFA,50:6D28D9,100:0d1117&section=footer" width="100%" />
