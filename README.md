@@ -77,7 +77,7 @@ I audit my own repositories for leaked secrets and broken access control, rewrit
 <summary><b>🧭 Choose your path: what are you here for?</b></summary>
 <br>
 
-- **Hiring?** Start with [Zagel](https://zagel-orpin.vercel.app/): live, public source, and a real-time system with an honest list of what it cannot do yet. Then [Inqaz](https://my-portfolio-mm2c.vercel.app/projects/inqaz) for AI and computer vision.
+- **Hiring?** Start with the products people actually use: [TalentScout AI × Lili](https://lili-hr-agent.vercel.app), a CV-screening agent that won 3rd place at Agents at Work, and [LM Reservations](https://youtu.be/MUpSX5gP1y4), restaurant booking for hotels and resorts built at LM Smart Solutions. Then [PetPluse](https://www.petpluse.com/), a live pet-care marketplace for Egypt.
 - **Want the full picture?** The [portfolio](https://my-portfolio-mm2c.vercel.app/) has every project, with the exact skills each one used.
 - **Want to collaborate?** [Use the contact form](https://my-portfolio-mm2c.vercel.app/#contact). I answer fast.
 
