@@ -54,7 +54,7 @@
 
 ## 🌍 Open source
 
-- **[image-upload-kit](https://github.com/MoElsherbiny/image-upload-kit)**: three merged pull requests. [#22](https://github.com/MoElsherbiny/image-upload-kit/pull/22) added SvelteKit and hardened Hono recipes to the docs. [#23](https://github.com/MoElsherbiny/image-upload-kit/pull/23) added an `animated` option that keeps GIF and WebP animations, with tests, and was approved after maintainer review. [#27](https://github.com/MoElsherbiny/image-upload-kit/pull/27) added a zero-dependency Vercel Blob storage adapter with unit tests and docs.
+- **[image-upload-kit](https://github.com/MoElsherbiny/image-upload-kit)**: four merged pull requests. [#22](https://github.com/MoElsherbiny/image-upload-kit/pull/22) added SvelteKit and hardened Hono recipes to the docs. [#23](https://github.com/MoElsherbiny/image-upload-kit/pull/23) added an `animated` option that keeps GIF and WebP animations, with tests, and was approved after maintainer review. [#27](https://github.com/MoElsherbiny/image-upload-kit/pull/27) added a zero-dependency Vercel Blob storage adapter with unit tests and docs. [#28](https://github.com/MoElsherbiny/image-upload-kit/pull/28) added a zero-dependency Google Cloud Storage adapter with abort support, create-only uploads, unit tests and docs.
 - **[Ghostfolio](https://github.com/ghostfolio/ghostfolio/issues/8600)**: proposed an Arabic (العربية) community translation and am waiting for the maintainers' answer before starting.
 
 ---
